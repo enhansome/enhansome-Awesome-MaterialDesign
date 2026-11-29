@@ -19,7 +19,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544176,
+            "stars": 544726,
             "topics": [
               "awesome",
               "awesome-list",
@@ -46,7 +46,7 @@
             "open_issues": 44,
             "owner": "wasabeef",
             "repo": "awesome-android-ui",
-            "stars": 58706,
+            "stars": 58726,
             "topics": [
               "android",
               "awesome",
@@ -71,7 +71,7 @@
             "open_issues": 55,
             "owner": "akullpp",
             "repo": "awesome-java",
-            "stars": 49662,
+            "stars": 49671,
             "topics": [
               "awesome",
               "awesome-list"
@@ -95,7 +95,7 @@
             "open_issues": 67,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33813,
+            "stars": 33814,
             "topics": []
           },
           "first_seen": "2026-08-28T15:48:43.093Z"
@@ -113,10 +113,10 @@
             "language": "Ruby",
             "license": "CC0-1.0",
             "last_commit": "2026-11-11T14:39:24Z",
-            "open_issues": 27,
+            "open_issues": 28,
             "owner": "matteocrippa",
             "repo": "awesome-swift",
-            "stars": 26407,
+            "stars": 26408,
             "topics": [
               "awesome",
               "awesome-list",
@@ -470,7 +470,7 @@
             "open_issues": 428,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54382,
+            "stars": 54388,
             "topics": [
               "android",
               "icons",
@@ -499,7 +499,7 @@
             "open_issues": 1147,
             "owner": "Templarian",
             "repo": "MaterialDesign",
-            "stars": 11315,
+            "stars": 11316,
             "topics": [
               "android",
               "bootstrap",
@@ -691,7 +691,7 @@
                 "open_issues": 139,
                 "owner": "MaterialDesignInXAML",
                 "repo": "MaterialDesignInXamlToolkit",
-                "stars": 16310,
+                "stars": 16308,
                 "topics": [
                   "c-sharp",
                   "design",
@@ -1222,7 +1222,7 @@
                 "open_issues": 11,
                 "owner": "mikepenz",
                 "repo": "MaterialDrawer",
-                "stars": 11643,
+                "stars": 11644,
                 "topics": [
                   "android",
                   "android-development",
@@ -2196,7 +2196,7 @@
                 "open_issues": 177,
                 "owner": "ksoichiro",
                 "repo": "Android-ObservableScrollView",
-                "stars": 9601,
+                "stars": 9602,
                 "topics": [
                   "android",
                   "android-library",
@@ -2600,7 +2600,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:36:20.166Z",
+    "last_updated": "2026-11-29T12:49:32.879Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of material design libs and res.",
