@@ -19,7 +19,7 @@
             "open_issues": 102,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 545961,
+            "stars": 546626,
             "topics": [
               "awesome",
               "awesome-list",
@@ -46,7 +46,7 @@
             "open_issues": 44,
             "owner": "wasabeef",
             "repo": "awesome-android-ui",
-            "stars": 58758,
+            "stars": 58772,
             "topics": [
               "android",
               "awesome",
@@ -68,10 +68,10 @@
             "language": null,
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-09-23T10:50:49Z",
-            "open_issues": 59,
+            "open_issues": 60,
             "owner": "akullpp",
             "repo": "awesome-java",
-            "stars": 49681,
+            "stars": 49692,
             "topics": [
               "awesome",
               "awesome-list"
@@ -95,7 +95,7 @@
             "open_issues": 68,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33819,
+            "stars": 33821,
             "topics": []
           },
           "first_seen": "2026-08-28T15:48:43.093Z"
@@ -116,7 +116,7 @@
             "open_issues": 31,
             "owner": "matteocrippa",
             "repo": "awesome-swift",
-            "stars": 26408,
+            "stars": 26411,
             "topics": [
               "awesome",
               "awesome-list",
@@ -193,7 +193,7 @@
             "language": "Shell",
             "license": null,
             "last_commit": "2026-07-16T16:17:42Z",
-            "open_issues": 105,
+            "open_issues": 107,
             "owner": "willianjusten",
             "repo": "awesome-svg",
             "stars": 4667,
@@ -470,7 +470,7 @@
             "open_issues": 430,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54401,
+            "stars": 54409,
             "topics": [
               "android",
               "icons",
@@ -499,7 +499,7 @@
             "open_issues": 1147,
             "owner": "Templarian",
             "repo": "MaterialDesign",
-            "stars": 11314,
+            "stars": 11313,
             "topics": [
               "android",
               "bootstrap",
@@ -1222,7 +1222,7 @@
                 "open_issues": 11,
                 "owner": "mikepenz",
                 "repo": "MaterialDrawer",
-                "stars": 11646,
+                "stars": 11647,
                 "topics": [
                   "android",
                   "android-development",
@@ -1639,7 +1639,7 @@
                 "open_issues": 22,
                 "owner": "kyleduo",
                 "repo": "SwitchButton",
-                "stars": 4735,
+                "stars": 4736,
                 "topics": [
                   "android",
                   "switchbutton",
@@ -1760,7 +1760,7 @@
                 "open_issues": 195,
                 "owner": "rengwuxian",
                 "repo": "MaterialEditText",
-                "stars": 6069,
+                "stars": 6068,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:48:43.093Z"
@@ -1900,7 +1900,7 @@
                 "open_issues": 21,
                 "owner": "lgvalle",
                 "repo": "Material-Animations",
-                "stars": 13522,
+                "stars": 13523,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:48:43.093Z"
@@ -1977,7 +1977,7 @@
                 "open_issues": 36,
                 "owner": "skyfishjy",
                 "repo": "android-ripple-background",
-                "stars": 2240,
+                "stars": 2239,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:48:43.093Z"
@@ -1998,7 +1998,7 @@
                 "open_issues": 52,
                 "owner": "balysv",
                 "repo": "material-ripple",
-                "stars": 2340,
+                "stars": 2339,
                 "topics": [
                   "android",
                   "java",
@@ -2196,7 +2196,7 @@
                 "open_issues": 177,
                 "owner": "ksoichiro",
                 "repo": "Android-ObservableScrollView",
-                "stars": 9603,
+                "stars": 9602,
                 "topics": [
                   "android",
                   "android-library",
@@ -2365,7 +2365,7 @@
                 "open_issues": 15,
                 "owner": "SamHerbert",
                 "repo": "SVG-Loaders",
-                "stars": 7028,
+                "stars": 7029,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:48:43.093Z"
@@ -2393,7 +2393,7 @@
                 "open_issues": 111,
                 "owner": "afollestad",
                 "repo": "material-dialogs",
-                "stars": 19524,
+                "stars": 19523,
                 "topics": [
                   "alert",
                   "android",
@@ -2500,7 +2500,7 @@
             "open_issues": 11,
             "owner": "chrisbanes",
             "repo": "philm",
-            "stars": 2059,
+            "stars": 2058,
             "topics": []
           },
           "first_seen": "2026-08-28T15:48:43.093Z"
@@ -2600,7 +2600,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:05:34.363Z",
+    "last_updated": "2026-12-03T03:19:55.919Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of material design libs and res.",
